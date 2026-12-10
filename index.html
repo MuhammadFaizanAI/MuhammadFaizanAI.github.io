@@ -1,77 +1,50 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Muhammad Faizan — Computer Science Student</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="./styles.css" />
-  </head>
-  <body>
-    <div id="app" class="page">
-      <header class="site-header">
-        <div class="container header-inner">
-          <a href="#top" class="brand" id="brand-name">Muhammad Faizan</a>
-          <nav class="nav" aria-label="Primary">
-            <a href="#projects">Projects</a>
-            <a href="#skills">Skills</a>
-            <a href="#contact">Contact</a>
-          </nav>
-          <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
-            Dark
-          </button>
-        </div>
-      </header>
-
-      <main id="top" class="container">
-        <!-- Hero -->
-        <section class="hero">
-          <p class="eyebrow" id="hero-eyebrow"></p>
-          <h1 class="hero-title" id="hero-title"></h1>
-          <p class="hero-bio" id="hero-bio"></p>
-          <div class="hero-actions" id="hero-actions"></div>
-        </section>
-
-        <!-- Projects -->
-        <section id="projects" class="section">
-          <div class="section-head">
-            <h2>Projects</h2>
-            <span class="section-note">Selected CS &amp; lab work</span>
-          </div>
-          <div class="project-list" id="project-list"></div>
-        </section>
-
-        <!-- Skills -->
-        <section id="skills" class="section">
-          <div class="section-head">
-            <h2>Skills</h2>
-            <span class="section-note">Tools &amp; fundamentals</span>
-          </div>
-          <div class="skill-groups" id="skill-groups"></div>
-        </section>
-
-        <!-- Contact -->
-        <section id="contact" class="section">
-          <div class="section-head">
-            <h2>Contact</h2>
-            <span class="section-note">Find me online</span>
-          </div>
-          <div class="contact-row" id="contact-row"></div>
-        </section>
-      </main>
-
-      <footer class="site-footer">
-        <div class="container footer-inner">
-          <span id="footer-text"></span>
-        </div>
-      </footer>
-    </div>
-
-    <script type="module" src="./main.js"></script>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Faizan | AI and Systems Engineering</title>
+<meta name="description" content="Muhammad Faizan, computer science student at FAST NUCES, aiming at AI, embedded and systems engineering.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+<nav><strong>Muhammad Faizan</strong><div><a href="#foundations">Foundations</a><a href="#tools">Tools</a><a href="#project">Project</a><a href="#contact">Contact</a><button id="theme" aria-label="Switch light or dark theme"><span class="i" style="--i:url(assets/icons/sun-moon.svg)" aria-hidden="true"></span></button></div></nav>
+<main>
+<div class="hero">
+  <div>
+    <h1>From silicon to intelligence.</h1>
+    <p class="lead">I’m a computer science student at FAST NUCES. I want to understand computer science deeply and become a computer scientist and AI/ML and systems engineer, bringing AI to embedded systems.</p>
+    <div class="btns"><a class="btn main" href="#project">See my project<span class="i" style="--i:url(assets/icons/arrow-up-right.svg)" aria-hidden="true"></span></a><a class="btn" href="https://github.com/MuhammadFaizanAI"><span class="i" style="--i:url(assets/icons/github.svg)" aria-hidden="true"></span>GitHub</a><a class="btn" href="https://www.linkedin.com/in/muhammadfaizanai"><span class="i" style="--i:url(assets/icons/linkedin.svg)" aria-hidden="true"></span>LinkedIn</a></div>
+  </div>
+  <div class="stack" aria-label="The layers I want to master">
+    <div class="layer" style="--k:var(--a)"><span class="i" style="--i:url(assets/icons/brain-circuit.svg)" aria-hidden="true"></span><div><b>Artificial intelligence</b><span>The goal: AI/ML that runs on real devices</span></div></div>
+    <div class="layer" style="--k:var(--b)"><span class="i" style="--i:url(assets/icons/code.svg)" aria-hidden="true"></span><div><b>Systems programming</b><span>C, C++, Rust and Python</span></div></div>
+    <div class="layer" style="--k:var(--c)"><span class="i" style="--i:url(assets/icons/circuit-board.svg)" aria-hidden="true"></span><div><b>Embedded systems</b><span>Software close to the hardware</span></div></div>
+    <div class="layer" style="--k:var(--a)"><span class="i" style="--i:url(assets/icons/cpu.svg)" aria-hidden="true"></span><div><b>Computer architecture</b><span>Assembly and machine organization</span></div></div>
+    <div class="layer" style="--k:var(--b)"><span class="i" style="--i:url(assets/icons/sigma.svg)" aria-hidden="true"></span><div><b>Mathematics</b><span>The base under everything</span></div></div>
+  </div>
+</div>
+<section id="foundations"><h2>Foundations</h2><div class="grid">
+  <div class="card"><span class="i" style="--i:url(assets/icons/binary.svg)" aria-hidden="true"></span><h3>Data structures and algorithms</h3><p>DSA: organizing data and solving problems efficiently.</p></div>
+  <div class="card" style="--k:var(--b)"><span class="i" style="--i:url(assets/icons/cpu.svg)" aria-hidden="true"></span><h3>Computer organization and architecture</h3><p>How processors and memory execute programs.</p></div>
+  <div class="card" style="--k:var(--c)"><span class="i" style="--i:url(assets/icons/terminal.svg)" aria-hidden="true"></span><h3>Assembly language</h3><p>Working with registers, memory and instructions directly.</p></div>
+  <div class="card" style="--k:var(--c)"><span class="i" style="--i:url(assets/icons/sigma.svg)" aria-hidden="true"></span><h3>Discrete mathematics</h3><p>Logic, proofs and graphs behind computation.</p></div>
+  <div class="card"><span class="i" style="--i:url(assets/icons/grid-3x3.svg)" aria-hidden="true"></span><h3>Linear algebra</h3><p>Vectors and matrices, the language of machine learning.</p></div>
+  <div class="card" style="--k:var(--b)"><span class="i" style="--i:url(assets/icons/trending-up.svg)" aria-hidden="true"></span><h3>Calculus</h3><p>Change and optimization, how models learn.</p></div>
+</div></section>
+<section id="tools"><h2>Languages and tools I’ve worked with</h2><ul class="tools" id="list"></ul></section>
+<section id="project"><h2>Featured project</h2>
+  <a class="project" href="https://muhammadfaizanai.github.io/dsa-learning-lab/">
+    <h3>DSA Learning Lab</h3>
+    <p>A digital engineering book and interactive knowledge hub with chapters, visualizers, quizzes and practical notes.</p>
+    <strong class="go">Open the lab<span class="i" style="--i:url(assets/icons/arrow-up-right.svg)" aria-hidden="true"></span></strong>
+  </a>
+</section>
+</main>
+<footer id="contact"><h2>Let’s connect</h2><div class="btns"><a class="btn" href="https://www.linkedin.com/in/muhammadfaizanai"><span class="i" style="--i:url(assets/icons/linkedin.svg)" aria-hidden="true"></span>LinkedIn</a><a class="btn" href="https://github.com/MuhammadFaizanAI"><span class="i" style="--i:url(assets/icons/github.svg)" aria-hidden="true"></span>GitHub</a><a class="btn" href="https://discord.com/users/raifaizan_38638"><span class="i" style="--i:url(assets/icons/discord.svg)" aria-hidden="true"></span>Discord</a></div>© 2026 Muhammad Faizan</footer>
+</div>
+<script src="main.js"></script>
+</body>
 </html>
