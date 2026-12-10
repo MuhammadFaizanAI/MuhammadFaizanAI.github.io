@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Muhammad Faizan — Computer Science Student</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="app" class="page">
+      <header class="site-header">
+        <div class="container header-inner">
+          <a href="#top" class="brand" id="brand-name">Muhammad Faizan</a>
+          <nav class="nav" aria-label="Primary">
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+          </nav>
+          <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+            Dark
+          </button>
+        </div>
+      </header>
+
+      <main id="top" class="container">
+        <!-- Hero -->
+        <section class="hero">
+          <p class="eyebrow" id="hero-eyebrow"></p>
+          <h1 class="hero-title" id="hero-title"></h1>
+          <p class="hero-bio" id="hero-bio"></p>
+          <div class="hero-actions" id="hero-actions"></div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="section">
+          <div class="section-head">
+            <h2>Projects</h2>
+            <span class="section-note">Selected CS &amp; lab work</span>
+          </div>
+          <div class="project-list" id="project-list"></div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="section">
+          <div class="section-head">
+            <h2>Skills</h2>
+            <span class="section-note">Tools &amp; fundamentals</span>
+          </div>
+          <div class="skill-groups" id="skill-groups"></div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section">
+          <div class="section-head">
+            <h2>Contact</h2>
+            <span class="section-note">Find me online</span>
+          </div>
+          <div class="contact-row" id="contact-row"></div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <span id="footer-text"></span>
+        </div>
+      </footer>
+    </div>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
